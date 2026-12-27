@@ -40,4 +40,4 @@ npm run build    # Static export to ./out
 
 ## License
 
-© 2024 HVNF Studios. All rights reserved.
+© 2026 HVNF Studios. All rights reserved.
